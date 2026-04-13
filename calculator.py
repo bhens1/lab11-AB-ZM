@@ -1,7 +1,6 @@
-# https://github.com/yourusername/lab11-XX-XX
+# https://github.com/bhens1/AB-ZM
 # Aadi Bhensdadia and Zhendi Ma
 import math
-
 def add(a, b):
     return a + b
 
